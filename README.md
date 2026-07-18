@@ -1,5 +1,5 @@
 # 💫 About Me:
-📚 I'm a 4th year B.Tech Computer Science student<br>🏓 I like to watch anime in my free time<br>🤖 Game developer (mainly 3D modeling)<br>👩‍💻 Full-Stack Web Developer (MERN stack)<br>💻 Devops tech lead @[Webdenso.com](https://www.webdenso.com)
+📚 I'm a 4th year B.Tech Computer Science student<br>🏓 I like to watch anime in my free time<br>🤖 Game developer (mainly 3D modeling)<br>👩‍💻 Full-Stack Web Developer (MERN stack)
 
 
 # 💻 Tech Stack:
